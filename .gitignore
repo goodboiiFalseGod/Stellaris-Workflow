@@ -1,0 +1,13 @@
+.tools/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+save-cache/
+logs/
+*.sav
+*.zip
